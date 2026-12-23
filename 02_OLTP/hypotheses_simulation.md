@@ -1,33 +1,25 @@
 # Hypothèses de simulation
 
-Les données internes sont **simulées**. Le script d'alimentation a été généré par `generer_oltp.py` avec la graine 2026.
+Les données internes sont **simulées** avec `generer_oltp.py` (graine 2026), sur la période du 01/01/2026 au 30/06/2026.
 
-## Volumes
+**Sites** : 12 sites, un par wilaya.
 
-**Sites** : 12
+**Installations** : 60, soit 5 par site, de 12,01 à 62,88 kW. L'installation INS-n est liée au site SIT-((n-1) mod 12 + 1) et à la source ((n-1) mod 4 + 1).
 
-**Installations** : 60, de 12,01 à 62,88 kW
+**Mise en service** : entre 2012 et juin 2025, donc toujours avant les relevés.
 
-**Équipements** : 177, soit 2 à 4 par installation
+**Équipements** : 177, soit 2 à 4 par installation. Environ 80 % en service, 12 % en maintenance et 8 % hors service.
 
-**Relevés** : 10 860, soit un par installation et par jour du 01/01/2026 au 30/06/2026
+**Relevés** : un par installation et par jour, soit 10 860.
 
-## Cohérence avec le fichier externe
+**Production** : basée sur la moyenne de l'installation dans le CSV, avec une variation saisonnière selon la source et un bruit aléatoire.
 
-Les codes vont de INS-001 à INS-060 et de SIT-001 à SIT-012, comme dans la convention du sujet.
+**Pannes** : certains relevés ont une production nulle (143 au total).
 
-**Site d'une installation n** : SIT-((n-1) mod 12 + 1)
+**Consommation** : un ratio propre à chaque site (de 0,60 à 1,20), plus forte en hiver et réduite de 10 % le week-end.
 
-**Source d'une installation n** : ((n-1) mod 4) + 1, dans l'ordre solaire, éolien, hydraulique, mixte
+**Lien avec le CSV** : aux dates communes, la production interne s'écarte de 0,5 à 6 % de la production externe.
 
-## Production et consommation
+**Limite** : l'OLTP a un relevé par jour, alors que le CSV en a environ un tous les 5 jours. La comparaison se fait sur les dates communes.
 
-La production dépend de la puissance et de la source. Le taux moyen de production (par rapport à la puissance × 24 h) est d'environ 20 % en solaire, 31 % en éolien, 50 % en hydraulique et 36 % en mixte.
-
-La consommation va d'environ 0,36 à 1,96 fois la production, ce qui donne des bilans positifs et négatifs.
-
-## Cohérence interne
-
-Toutes les installations ont été mises en service avant 2026. Les valeurs sont positives ou nulles, sans doublon par installation et par date.
-
-Le fichier externe n'est pas inséré dans la base OLTP.
+**Unités** : toutes les valeurs sont en kWh. Le CSV n'est ni modifié ni inséré dans l'OLTP.
