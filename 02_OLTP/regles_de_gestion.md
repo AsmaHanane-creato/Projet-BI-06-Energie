@@ -1,21 +1,25 @@
 # Règles de gestion
 
-**RG1** : un site possède au moins une installation, et une installation appartient à un seul site.
+**RG1** : un site regroupe une ou plusieurs installations, et une installation appartient à un seul site.
 
-**RG2** : une installation utilise une seule source d'énergie : solaire, éolien, hydraulique ou mixte.
+**RG2** : une installation possède une seule source d'énergie : solaire, éolien, hydraulique ou mixte.
 
-**RG3** : une installation comporte de 2 à 4 équipements, et un équipement appartient à une seule installation.
+**RG3** : une installation comporte un ou plusieurs équipements, et un équipement appartient à une seule installation.
 
-**RG4** : un relevé concerne une seule installation.
+**RG4** : un relevé concerne une seule installation à une date donnée.
 
-**RG5** : une installation a au maximum un relevé par date.
+**RG5** : il existe au plus un relevé par installation et par date.
 
-**RG6** : la production et la consommation ne peuvent pas être négatives.
+**RG6** : la production et la consommation, en kWh, sont supérieures ou égales à 0.
 
-**RG7** : les codes vont de SIT-001 à SIT-012 pour les sites et de INS-001 à INS-060 pour les installations.
+**RG7** : les codes vont de INS-001 à INS-060 pour les installations et de SIT-001 à SIT-012 pour les sites.
 
-**RG8** : les relevés sont compris entre le 01/01/2026 et le 30/06/2026.
+**RG8** : la date d'un relevé est comprise entre le 01/01/2026 et le 30/06/2026.
 
-**RG9** : on ne peut pas supprimer une installation qui possède des relevés.
+**RG9** : une installation ne peut pas être supprimée tant qu'elle possède des relevés ou des équipements.
 
-**RG10** : la date d'un relevé ne peut pas précéder la mise en service de l'installation.
+**RG10** : la date de mise en service d'une installation est antérieure ou égale à la date de ses relevés.
+
+**RG11** : les relevés du partenaire restent dans le fichier CSV ; ils ne sont pas reproduits dans l'OLTP.
+
+**RG12** : la production et la consommation sont exprimées en kWh dans l'OLTP.
