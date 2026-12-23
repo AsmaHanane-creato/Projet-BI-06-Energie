@@ -1,0 +1,61 @@
+﻿Code_Installation;Nom_Installation;Code_Site;Id_Source;Puissance_kW;Date_Mise_Service
+INS-001;Centrale solaire Tizi Ouzou 1;SIT-001;1;60.12;2023-04-09
+INS-002;Centrale éolienne Alger 1;SIT-002;2;30.92;2014-01-13
+INS-003;Centrale hydraulique Oran 1;SIT-003;3;12.01;2021-11-20
+INS-004;Centrale mixte Constantine 1;SIT-004;4;17.39;2013-01-02
+INS-005;Centrale solaire Béjaïa 1;SIT-005;1;32.22;2016-05-06
+INS-006;Centrale éolienne Ghardaïa 1;SIT-006;2;25.24;2012-04-16
+INS-007;Centrale hydraulique Adrar 1;SIT-007;3;16.91;2014-01-22
+INS-008;Centrale mixte Tamanrasset 1;SIT-008;4;25.09;2019-10-14
+INS-009;Centrale solaire Batna 1;SIT-009;1;44.48;2018-10-17
+INS-010;Centrale éolienne Biskra 1;SIT-010;2;32.56;2025-01-26
+INS-011;Centrale hydraulique Djelfa 1;SIT-011;3;20.35;2014-09-19
+INS-012;Centrale mixte Laghouat 1;SIT-012;4;30.13;2012-04-18
+INS-013;Centrale solaire Tizi Ouzou 2;SIT-001;1;56.12;2014-03-20
+INS-014;Centrale éolienne Alger 2;SIT-002;2;39.66;2014-01-05
+INS-015;Centrale hydraulique Oran 2;SIT-003;3;28.29;2018-02-24
+INS-016;Centrale mixte Constantine 2;SIT-004;4;35.33;2015-12-09
+INS-017;Centrale solaire Béjaïa 2;SIT-005;1;46.22;2018-09-01
+INS-018;Centrale éolienne Ghardaïa 2;SIT-006;2;18.12;2015-01-29
+INS-019;Centrale hydraulique Adrar 2;SIT-007;3;12.99;2019-08-06
+INS-020;Centrale mixte Tamanrasset 2;SIT-008;4;19.25;2013-02-07
+INS-021;Centrale solaire Batna 2;SIT-009;1;37.11;2022-07-24
+INS-022;Centrale éolienne Biskra 2;SIT-010;2;25.13;2021-10-27
+INS-023;Centrale hydraulique Djelfa 2;SIT-011;3;19.01;2012-08-16
+INS-024;Centrale mixte Laghouat 2;SIT-012;4;24.24;2017-03-08
+INS-025;Centrale solaire Tizi Ouzou 3;SIT-001;1;45.41;2022-06-26
+INS-026;Centrale éolienne Alger 3;SIT-002;2;33.14;2017-01-08
+INS-027;Centrale hydraulique Oran 3;SIT-003;3;24.07;2021-03-15
+INS-028;Centrale mixte Constantine 3;SIT-004;4;30.89;2025-06-26
+INS-029;Centrale solaire Béjaïa 3;SIT-005;1;58.38;2019-10-17
+INS-030;Centrale éolienne Ghardaïa 3;SIT-006;2;41.48;2018-03-07
+INS-031;Centrale hydraulique Adrar 3;SIT-007;3;27.26;2014-11-08
+INS-032;Centrale mixte Tamanrasset 3;SIT-008;4;26.59;2020-07-05
+INS-033;Centrale solaire Batna 3;SIT-009;1;47.61;2017-08-15
+INS-034;Centrale éolienne Biskra 3;SIT-010;2;19.64;2020-07-22
+INS-035;Centrale hydraulique Djelfa 3;SIT-011;3;14.16;2023-07-30
+INS-036;Centrale mixte Laghouat 3;SIT-012;4;20.56;2014-06-14
+INS-037;Centrale solaire Tizi Ouzou 4;SIT-001;1;36.55;2017-09-05
+INS-038;Centrale éolienne Alger 4;SIT-002;2;26.26;2018-05-17
+INS-039;Centrale hydraulique Oran 4;SIT-003;3;18.00;2016-11-11
+INS-040;Centrale mixte Constantine 4;SIT-004;4;25.52;2024-05-21
+INS-041;Centrale solaire Béjaïa 4;SIT-005;1;47.64;2017-02-11
+INS-042;Centrale éolienne Ghardaïa 4;SIT-006;2;36.75;2013-06-03
+INS-043;Centrale hydraulique Adrar 4;SIT-007;3;23.53;2015-11-17
+INS-044;Centrale mixte Tamanrasset 4;SIT-008;4;32.01;2020-11-29
+INS-045;Centrale solaire Batna 4;SIT-009;1;62.88;2014-09-05
+INS-046;Centrale éolienne Biskra 4;SIT-010;2;42.25;2022-09-22
+INS-047;Centrale hydraulique Djelfa 4;SIT-011;3;29.35;2012-08-10
+INS-048;Centrale mixte Laghouat 4;SIT-012;4;15.88;2021-04-27
+INS-049;Centrale solaire Tizi Ouzou 5;SIT-001;1;28.56;2012-03-04
+INS-050;Centrale éolienne Alger 5;SIT-002;2;22.17;2024-06-20
+INS-051;Centrale hydraulique Oran 5;SIT-003;3;16.02;2014-08-31
+INS-052;Centrale mixte Constantine 5;SIT-004;4;21.62;2024-11-28
+INS-053;Centrale solaire Béjaïa 5;SIT-005;1;40.38;2013-04-13
+INS-054;Centrale éolienne Ghardaïa 5;SIT-006;2;27.97;2014-11-21
+INS-055;Centrale hydraulique Adrar 5;SIT-007;3;20.23;2021-03-19
+INS-056;Centrale mixte Tamanrasset 5;SIT-008;4;26.93;2024-07-20
+INS-057;Centrale solaire Batna 5;SIT-009;1;52.54;2014-05-15
+INS-058;Centrale éolienne Biskra 5;SIT-010;2;34.95;2015-10-09
+INS-059;Centrale hydraulique Djelfa 5;SIT-011;3;25.37;2014-01-27
+INS-060;Centrale mixte Laghouat 5;SIT-012;4;35.71;2025-04-21

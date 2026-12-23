@@ -1,0 +1,178 @@
+﻿Id_Equipement;Type_Equipement;Etat;Code_Installation
+1;Panneau photovoltaïque;En service;INS-001
+2;Onduleur;En service;INS-001
+3;Compteur de production;En service;INS-001
+4;Batterie de stockage;En service;INS-001
+5;Turbine éolienne;En service;INS-002
+6;Générateur;En service;INS-002
+7;Transformateur;En service;INS-002
+8;Compteur de production;En service;INS-002
+9;Turbine hydraulique;En service;INS-003
+10;Alternateur;En maintenance;INS-003
+11;Vanne de régulation;En service;INS-003
+12;Compteur de production;Hors service;INS-003
+13;Panneau photovoltaïque;En service;INS-004
+14;Transformateur;En service;INS-004
+15;Panneau photovoltaïque;En service;INS-005
+16;Onduleur;En service;INS-005
+17;Compteur de production;En service;INS-005
+18;Batterie de stockage;En service;INS-005
+19;Turbine éolienne;En maintenance;INS-006
+20;Compteur de production;En service;INS-006
+21;Alternateur;En service;INS-007
+22;Vanne de régulation;En maintenance;INS-007
+23;Compteur de production;En service;INS-007
+24;Panneau photovoltaïque;En service;INS-008
+25;Onduleur;En service;INS-008
+26;Onduleur;En service;INS-009
+27;Compteur de production;En service;INS-009
+28;Batterie de stockage;En service;INS-009
+29;Turbine éolienne;En service;INS-010
+30;Générateur;Hors service;INS-010
+31;Transformateur;En service;INS-010
+32;Compteur de production;En service;INS-010
+33;Vanne de régulation;En service;INS-011
+34;Compteur de production;En service;INS-011
+35;Turbine éolienne;En service;INS-012
+36;Onduleur;En service;INS-012
+37;Transformateur;En service;INS-012
+38;Panneau photovoltaïque;En service;INS-013
+39;Onduleur;En maintenance;INS-013
+40;Batterie de stockage;Hors service;INS-013
+41;Turbine éolienne;En service;INS-014
+42;Transformateur;En service;INS-014
+43;Compteur de production;En maintenance;INS-014
+44;Alternateur;Hors service;INS-015
+45;Compteur de production;En service;INS-015
+46;Panneau photovoltaïque;En service;INS-016
+47;Onduleur;En service;INS-016
+48;Transformateur;En maintenance;INS-016
+49;Panneau photovoltaïque;En service;INS-017
+50;Onduleur;Hors service;INS-017
+51;Compteur de production;En service;INS-017
+52;Batterie de stockage;En service;INS-017
+53;Turbine éolienne;En service;INS-018
+54;Générateur;En service;INS-018
+55;Transformateur;En service;INS-018
+56;Compteur de production;En service;INS-018
+57;Alternateur;En service;INS-019
+58;Vanne de régulation;En service;INS-019
+59;Compteur de production;En service;INS-019
+60;Turbine éolienne;En service;INS-020
+61;Onduleur;En service;INS-020
+62;Transformateur;En service;INS-020
+63;Panneau photovoltaïque;En service;INS-021
+64;Onduleur;En service;INS-021
+65;Compteur de production;En service;INS-021
+66;Batterie de stockage;En service;INS-021
+67;Générateur;En service;INS-022
+68;Compteur de production;En service;INS-022
+69;Turbine hydraulique;En service;INS-023
+70;Compteur de production;En service;INS-023
+71;Panneau photovoltaïque;En service;INS-024
+72;Turbine éolienne;En maintenance;INS-024
+73;Transformateur;En service;INS-024
+74;Panneau photovoltaïque;Hors service;INS-025
+75;Onduleur;En service;INS-025
+76;Turbine éolienne;Hors service;INS-026
+77;Générateur;En maintenance;INS-026
+78;Transformateur;En service;INS-026
+79;Compteur de production;En service;INS-026
+80;Turbine hydraulique;En service;INS-027
+81;Alternateur;En service;INS-027
+82;Compteur de production;En service;INS-027
+83;Panneau photovoltaïque;En maintenance;INS-028
+84;Turbine éolienne;En service;INS-028
+85;Onduleur;En service;INS-028
+86;Panneau photovoltaïque;Hors service;INS-029
+87;Onduleur;En service;INS-029
+88;Batterie de stockage;En service;INS-029
+89;Générateur;En service;INS-030
+90;Compteur de production;En service;INS-030
+91;Alternateur;En service;INS-031
+92;Compteur de production;En service;INS-031
+93;Panneau photovoltaïque;En maintenance;INS-032
+94;Turbine éolienne;En service;INS-032
+95;Transformateur;En service;INS-032
+96;Panneau photovoltaïque;En service;INS-033
+97;Compteur de production;En service;INS-033
+98;Transformateur;En service;INS-034
+99;Compteur de production;En service;INS-034
+100;Alternateur;En service;INS-035
+101;Vanne de régulation;En service;INS-035
+102;Compteur de production;En service;INS-035
+103;Panneau photovoltaïque;En service;INS-036
+104;Onduleur;En service;INS-036
+105;Transformateur;En service;INS-036
+106;Panneau photovoltaïque;En service;INS-037
+107;Onduleur;En service;INS-037
+108;Compteur de production;En service;INS-037
+109;Transformateur;En service;INS-038
+110;Compteur de production;En service;INS-038
+111;Turbine hydraulique;En maintenance;INS-039
+112;Alternateur;Hors service;INS-039
+113;Vanne de régulation;En service;INS-039
+114;Compteur de production;En service;INS-039
+115;Panneau photovoltaïque;En service;INS-040
+116;Turbine éolienne;En service;INS-040
+117;Transformateur;En service;INS-040
+118;Panneau photovoltaïque;En service;INS-041
+119;Compteur de production;En service;INS-041
+120;Turbine éolienne;Hors service;INS-042
+121;Générateur;En service;INS-042
+122;Transformateur;En maintenance;INS-042
+123;Compteur de production;En service;INS-042
+124;Turbine hydraulique;En service;INS-043
+125;Vanne de régulation;En service;INS-043
+126;Compteur de production;En service;INS-043
+127;Panneau photovoltaïque;En service;INS-044
+128;Onduleur;En service;INS-044
+129;Onduleur;En service;INS-045
+130;Compteur de production;En service;INS-045
+131;Batterie de stockage;En maintenance;INS-045
+132;Générateur;En maintenance;INS-046
+133;Transformateur;En service;INS-046
+134;Compteur de production;En maintenance;INS-046
+135;Alternateur;En service;INS-047
+136;Vanne de régulation;En service;INS-047
+137;Turbine éolienne;En service;INS-048
+138;Onduleur;En service;INS-048
+139;Transformateur;En service;INS-048
+140;Panneau photovoltaïque;En service;INS-049
+141;Compteur de production;En maintenance;INS-049
+142;Batterie de stockage;Hors service;INS-049
+143;Turbine éolienne;En service;INS-050
+144;Générateur;En service;INS-050
+145;Transformateur;En service;INS-050
+146;Compteur de production;Hors service;INS-050
+147;Turbine hydraulique;En service;INS-051
+148;Alternateur;En service;INS-051
+149;Vanne de régulation;En service;INS-051
+150;Compteur de production;En maintenance;INS-051
+151;Turbine éolienne;En service;INS-052
+152;Onduleur;En maintenance;INS-052
+153;Transformateur;En service;INS-052
+154;Compteur de production;En service;INS-053
+155;Batterie de stockage;En service;INS-053
+156;Turbine éolienne;En service;INS-054
+157;Transformateur;En service;INS-054
+158;Compteur de production;En service;INS-054
+159;Vanne de régulation;En maintenance;INS-055
+160;Compteur de production;En maintenance;INS-055
+161;Panneau photovoltaïque;En service;INS-056
+162;Turbine éolienne;En service;INS-056
+163;Onduleur;En maintenance;INS-056
+164;Transformateur;En service;INS-056
+165;Panneau photovoltaïque;En service;INS-057
+166;Onduleur;En maintenance;INS-057
+167;Compteur de production;En service;INS-057
+168;Batterie de stockage;Hors service;INS-057
+169;Générateur;En service;INS-058
+170;Transformateur;En service;INS-058
+171;Compteur de production;En service;INS-058
+172;Turbine hydraulique;En service;INS-059
+173;Alternateur;En service;INS-059
+174;Vanne de régulation;En service;INS-059
+175;Compteur de production;En service;INS-059
+176;Turbine éolienne;En service;INS-060
+177;Transformateur;Hors service;INS-060
