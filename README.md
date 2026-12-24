@@ -27,7 +27,7 @@ et les relevés d'un partenaire externe, afin d'aider la direction à prendre se
 - Batna, Djelfa et Constantine sont déficitaires en hiver.
 
 ## 👩‍💻 Équipe
-OUSADANE Ghania, ASMA Hanane, BOUADEMA Zakia, BOUREMA Hanane, HADDAD Imane
+OUSADANE Ghania, ASMA Hanane, BOUADEMA Zakia, BOUREMMA Hanane, HADDAD Imene
 
 **Encadrante :** Mme Samia LAZIB
 
