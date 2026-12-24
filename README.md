@@ -57,7 +57,7 @@ Outils : SQL Server, SSMS, Visual Studio (SSIS et SSAS), Power BI Desktop.
 - Utiliser des données réelles sur une période plus longue.
 
 ## 👩‍💻 Équipe
-OUSADANE Ghania, ASMA Hanane, BOUADEMA Zakia, BOUREMMA Hanane, HADDAD Imene
+ ASMA Hanane,OUSADANE Ghania, BOUADEMA Zakia, BOUREMMA Hanane, HADDAD Imene
 
 **Encadrante :** Mme Samia LAZIB
 
