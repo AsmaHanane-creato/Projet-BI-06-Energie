@@ -1,6 +1,6 @@
 # ⚡ Projet BI 06 : Production et consommation énergétique
 
-**Module :** Business Intelligence | **Niveau :** 4e année Ingénieur IA, UMMTO | **Année :** 2026/2027
+**Module :** Business Intelligence | **Niveau :** 4eme année Ingénieur IA, UMMTO | **Année :** 2026/2027
 
 ## 📌 Présentation
 Ce projet réunit les données internes d'un parc énergétique (12 sites, 60 installations)
@@ -31,7 +31,7 @@ Outils : SQL Server, SSMS, Visual Studio (SSIS et SSAS), Power BI Desktop.
 1. Exécuter les scripts 01 à 04 (OLTP).
 2. Exécuter le script 05 (entrepôt).
 3. Exécuter les scripts 06 et 07 (staging et procédures).
-4. Placer le CSV externe dans `C:\ETL_BI06\ETL_Energie\`, adapter les connexions, puis exécuter le package SSIS.
+4.Adapter les connexions, puis exécuter le package SSIS.
 5. Exécuter le script 08 (contrôles), puis les scripts 09 à 11.
 6. Adapter la connexion du cube, le déployer et le traiter.
 7. Ouvrir le fichier `.pbix`, indiquer l'emplacement du fichier Excel et actualiser.
