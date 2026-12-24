@@ -1,2 +1,7 @@
-Create 05_OLAP_Cube for multidimensional cube design
-Dossier réservé à la conception et à la configuration du cube multidimensionnel
+# Cube OLAP
+
+Cube construit avec SSAS sur l'entrepôt DW_Energie.
+
+**SSAS** : les fichiers du projet.
+
+**Captures** : la construction, le déploiement et les opérations OLAP.
